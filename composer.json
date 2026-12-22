@@ -1,0 +1,52 @@
+{
+    "name": "skrynya/laravel-json-extra",
+    "description": "Reusable JSON extra attributes, pivot metadata and virtual Eloquent columns.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Serhii Nekhaienko",
+            "email": "serhii.nekhaienko@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^11.0",
+        "pestphp/pest": "^4.7.8 || ^5.4",
+        "pestphp/pest-plugin-laravel": "^4.1 || ^5.0",
+        "symfony/translation": "^7.4 || ^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Skrynya\\Laravel\\JsonExtra\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Skrynya\\Laravel\\JsonExtra\\JsonExtraServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "format": "pint"
+    }
+}
